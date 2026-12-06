@@ -36,11 +36,11 @@
 
 ## Текущая версия
 
-**2.3** (28 ноября 2026) — APK: `RungeSphere-2.3.apk`, 4 236 862 байта (4,04 МБ), versionCode 14.
+**2.3** (28 ноября 2026) — APK: `RungeSphere-2.3.apk`, 4 236 946 байт (4,04 МБ), versionCode 14.
 
 SHA-256:
 ```
-1E94C8F49180F875885FEDEBE22A329A68260D9C38DC50FD37EA107E764E68E2
+A599BB15E188056357FE97EACA30EB1E0CF4AA76F19AAFB446E59F384D4EFDF7
 ```
 
 Что нового в 2.3: онбординг из 4 экранов с объяснением автобаланса,
@@ -100,7 +100,7 @@ SHA-256:
 
 SHA-256:
 ```
-1E94C8F49180F875885FEDEBE22A329A68260D9C38DC50FD37EA107E764E68E2
+A599BB15E188056357FE97EACA30EB1E0CF4AA76F19AAFB446E59F384D4EFDF7
 ```
 
 New in 2.3: four-step onboarding explaining auto-balance, cheat-sheet
